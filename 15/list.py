@@ -1,0 +1,14 @@
+# marks=[45,78,12,9,41]
+# mixed=[90,"hello",3.14]
+# print(marks[1])
+# print(mixed[2])
+# print(marks[-1])
+# print(mixed[-2])
+# print(marks[1:3])
+# print(marks[1:4])
+# print(marks[1:])
+# print(marks[:4])
+# print(marks[:])
+# print(len(marks))
+# print(max(marks))
+# print(min(marks))
