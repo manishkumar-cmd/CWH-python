@@ -1,0 +1,16 @@
+set={1,2,3,4,5}
+print(set,type(set))
+# print(set[1])
+set.add(6)
+print(set)
+set.remove(1)
+print(set)
+set.pop()
+print(set)
+set.clear()
+print(set)
+set.discard(1)
+print(set)
+set.update([1,2,3,4,5])
+print(set)
+
